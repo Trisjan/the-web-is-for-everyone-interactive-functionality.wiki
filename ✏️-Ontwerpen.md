@@ -17,7 +17,7 @@ De wireflow hierboven is gemaakt op basis van de userstory: _"Als docent wil ik 
 5. Na het plaatsen van de comment ga je terug naar het overzicht van de comments en kan je je eigen comment zien staan omdat deze nu in de api staat en nu vertoond kan worden.
 
 # Control flow college 3 April
-Tijdens de college van 3 April werd er uitgelegd wat een control flow is. Wij moesten dit ook maken van onze website en onze code. Specifiek de serverside code.
+Tijdens de college van 3 April werd er uitgelegd wat een control flow is. Wij moesten dit ook maken van onze website en onze code. Specifiek de serverside code. Ik heb de mijne in figjam gemaakt omdat ik dat handig vond en het resultaat er mooier uit ziet digitaal. [Hier](https://www.figma.com/file/ke51jyFjO5riT2HD6su3Mm/Control-flow?node-id=0%3A1&t=R6K22Ef07Ma9D8Dc-1) is de link naar de figjam digitaal.
 
 ## Mijn control flow 
 
