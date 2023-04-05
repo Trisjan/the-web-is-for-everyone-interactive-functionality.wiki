@@ -22,3 +22,15 @@ Tijdens de college van 3 April werd er uitgelegd wat een control flow is. Wij mo
 ## Mijn control flow 
 
 ![Control-flow-vt](https://user-images.githubusercontent.com/74552944/230193167-cbe1c181-bbeb-439e-9c74-d27a1bb75df7.png)
+
+# Feedback op de opdracht gever
+Tijdens het bouwen en designen kwamen Eliza en ik erachter dat er een overbodige pagina was en dat deze gecombineerd kon worden met een andere. Dit hebben wij op tafel neergelegd bij de opdrachtgever. Zij vond het goed dat we met het idee kwamen en dit hebben we dan ook in onze eigen uitwerking meegenomen
+
+![image](https://user-images.githubusercontent.com/74552944/230211678-f2689095-8f08-4e06-8e0a-ae6cde6dba2d.png)
+
+## Oud vs nieuw
+**OUD**
+![image](https://user-images.githubusercontent.com/74552944/230211823-67e5e0d8-a6ea-433b-8c8d-6e16f518ad4f.png)
+
+**NIEUW**
+![image](https://user-images.githubusercontent.com/74552944/230211947-9dd7c47f-d3a9-442d-bbb0-33cc1b5c5e55.png)
