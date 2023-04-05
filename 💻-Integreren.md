@@ -1,1 +1,1 @@
-Voor het integreren heb ik
+Voor het integreren van het project heb ik gebruik gemaakt van github desktop en de cyclic app. Dankzij de cyclic app heb ik mijn site live kunnen zetten en is deze te vinden via deze link https://weak-red-chiton.cyclic.app/
