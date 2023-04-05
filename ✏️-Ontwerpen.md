@@ -15,3 +15,10 @@ De wireflow hierboven is gemaakt op basis van de userstory: _"Als docent wil ik 
 3. In deze wireframe zie je de formulier wanneer je een comment wilt plaatsen. Hier zie je dan 2 text area's. De bovenste is voor de naam en de onderste is voor de comment. Wanneer de text area nog niet ingevuld is zie je een placeholder.
 4. In fase 4 heb ik 2 scenario's getekend. De linker is wanneer je alles ingevuld hebt en het opstuurt, wanneer je de formulier volledig ingevuld heb en verstuurd krijg je een check icoon te zien als feedback voor de gebruiker dat het gelukt is. In de rechter scenario is een textarea niet ingevuld maar wel gedrukt op versturen, de gebruiker krijgt dan feedback van dat hij/zij alles moet invullen.
 5. Na het plaatsen van de comment ga je terug naar het overzicht van de comments en kan je je eigen comment zien staan omdat deze nu in de api staat en nu vertoond kan worden.
+
+# Control flow college 3 April
+Tijdens de college van 3 April werd er uitgelegd wat een control flow is. Wij moesten dit ook maken van onze website en onze code. Specifiek de serverside code.
+
+## Mijn control flow 
+
+![Control-flow-vt](https://user-images.githubusercontent.com/74552944/230193167-cbe1c181-bbeb-439e-9c74-d27a1bb75df7.png)
