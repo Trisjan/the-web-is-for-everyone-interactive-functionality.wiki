@@ -25,6 +25,10 @@ Voor het bouwen van de site zal ik de volgende technieken gebruiken:
 * Javascript
 * API van de opdrachtgever
 * Lighthouse
+* Routing
+* POST method
+* Feature detection
+* Control Flow
 
 ## Ideeën / Gedachtes
 Voor het opleveren van een goede eindresultaat die ook responsive is en accessible zal ik mijn site mobile-first bouwen. Daarnaast ga ik een overzichtspagina (weer) maken en de mogelijkheid geven om op een werkvorm te kunnen drukken waardoor je verder gaat naar de detail pagina en daar de comments kan plaatsen. Misschien dat ik een modal gebruik voor de formulier van een nieuwe comment, maar daar ben ik nog niet zeker van hoe dit zal uitpakken en hoe ik dat responsive ga maken. Ook zal ik veel voorkomende onderdelen van de site weer in partials zetten zoals onder andere de navbar en de footer. Wanneer ik materie van de opdrachtgever nodig heb zal ik deze indien nodig benaderen en vragen voor de benodigde materiaal.
